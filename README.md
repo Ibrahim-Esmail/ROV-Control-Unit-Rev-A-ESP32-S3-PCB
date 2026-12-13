@@ -58,7 +58,7 @@ The Control Unit Board contains the microcontroller (ESP32), which is responsibl
 - Did PCB layout, routing and design-rule check (DRC)
 - Hand-soldered / using soldering iron and hot air soldering staion
 - Debugged and validated the hardware
-- Wrote the firmware / simple test code using Arduino IDE
+- Wrote the firmware test code using Arduino IDE
 
 
 

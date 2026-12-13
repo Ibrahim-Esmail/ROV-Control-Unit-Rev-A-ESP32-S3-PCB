@@ -34,7 +34,7 @@
 4. [Schematic Design](#schematic-design)
 5. [PCB Layout](#pcb-layout)
 6. [3D Model](#3d--model)  
-7. Challenges & Lessons Learned](#-challenges--lessons-learned)
+7. Challenges & Lessons Learned](#challenges--lessons-learned)
 
 
 

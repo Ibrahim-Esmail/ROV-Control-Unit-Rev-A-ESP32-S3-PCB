@@ -24,7 +24,7 @@
 
 ##  Table of Contents
  
-1. [Overview](#overview)
+%%1. [Overview](#overview)
 2. [My Role & Contribution](#my-role--contribution)
 3. [Key Features & Specifications](#key-features--specifications)
 6. [Schematic Design](#schematic-design)

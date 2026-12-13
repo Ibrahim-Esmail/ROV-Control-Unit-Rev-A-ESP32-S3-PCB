@@ -5,7 +5,7 @@
 <table>
   <tr>
     <td align="center">
-      <img src="https://github.com/user-attachments/assets/d92d8d9b-7b69-4f24-af76-6f64e09dc0a8"width="400" >
+      <img src="https://github.com/user-attachments/assets/99f401b8-b63f-4e33-b998-1a5f2a7e4367"width="400" >
       <br>
       <strong>Render</strong>
       <br>
@@ -22,14 +22,19 @@
 
 
 
+
+
+
+
 ##  Table of Contents
  
 1. [Overview](#overview)
 2. [My Role & Contribution](#my-role--contribution)
 3. [Key Features & Specifications](#key-features--specifications)
-6. [Schematic Design](#schematic-design)
-7. [PCB Layout](#pcb-layout)
-8. [Challenges & Lessons Learned](#-challenges--lessons-learned)
+4. [Schematic Design](#schematic-design)
+5. [PCB Layout](#pcb-layout)
+6. [3D Model](#3d--model)  
+7. Challenges & Lessons Learned](#-challenges--lessons-learned)
 
 
 
@@ -118,6 +123,31 @@ The Control Unit Board contains the microcontroller (ESP32), which is responsibl
   <img src="https://github.com/user-attachments/assets/462db814-176a-4571-8142-d05e316221a2"width="60%"/>
 </p>
 <p align="center"><b>Figure 7: Bottom Layer </b></p>
+
+
+
+## 3D-Model
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center"><img src="https://github.com/user-attachments/assets/dc8e8fb4-a2e6-4f11-a7f3-02e3001092db" width="420" alt="3D model view 1"/></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/577bb05a-8bb4-44e1-a3a8-0f1d891fd3fa"width="420" alt="3D model view 2"/></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://github.com/user-attachments/assets/4d0648c9-0e40-403e-af49-900dd810cf8e" width="420" alt="3D model view 3"/></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/38e4452a-2657-4691-aaae-ed284ba99786" width="420" alt="3D model view 4"/></td>
+  </tr>
+</table>
+</div>
+
+
+
+
+
+
+
+
 
 
 
